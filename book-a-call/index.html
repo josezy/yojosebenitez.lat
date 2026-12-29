@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Book a Call | Jose Benitez</title>
+    <meta
+      name="description"
+      content="Book a 30-minute call with Jose Benitez, full-stack engineer — web platforms, AI agents, Web3 and mobile apps."
+    />
+    <meta name="robots" content="index, follow" />
+    <meta name="author" content="Jose Benitez" />
+    <link rel="canonical" href="https://yojosebenitez.lat/book-a-call/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://yojosebenitez.lat/book-a-call/" />
+    <meta property="og:title" content="Book a Call | Jose Benitez" />
+    <meta
+      property="og:description"
+      content="Pick a time for a 30-minute call to talk about your project."
+    />
+    <meta property="og:image" content="https://yojosebenitez.lat/public/og-image.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Book a Call | Jose Benitez" />
+    <meta
+      name="twitter:description"
+      content="Pick a time for a 30-minute call to talk about your project."
+    />
+    <meta name="twitter:image" content="https://yojosebenitez.lat/public/og-image.png" />
+    <link rel="icon" href="/public/favicon.ico" />
+    <meta name="theme-color" content="#243e36" />
+    <link rel="preconnect" href="https://app.cal.com" />
+    <link rel="stylesheet" href="/styles.css" />
+    <link rel="stylesheet" href="/case-study.css" />
+  </head>
+  <body>
+    <header class="hero hero--case-study">
+      <div class="hero__inner hero__boot">
+        <div class="hero__identity">
+          <p class="eyebrow">
+            <a class="case-study__back" href="/">← Resume</a> · Booking
+          </p>
+          <h1>Book a call</h1>
+          <p class="headline">30 minutes to talk about your project, team or idea</p>
+        </div>
+        <ul class="hero__meta">
+          <li>30 min · video call</li>
+          <li>
+            <a href="mailto:contact@yojosebenitez.lat">contact@yojosebenitez.lat</a>
+          </li>
+        </ul>
+      </div>
+    </header>
+
+    <main class="layout">
+      <section>
+        <h2>Pick a time</h2>
+        <div id="cal-embed" class="booking__embed"></div>
+        <p class="booking__fallback">
+          Calendar not loading?
+          <a href="https://cal.com/yojosebenitez/30min" target="_blank" rel="noopener noreferrer"
+            >Open the booking page</a
+          >
+          or email <a href="mailto:contact@yojosebenitez.lat">contact@yojosebenitez.lat</a>.
+        </p>
+      </section>
+
+      <section>
+        <p class="case-study__nav">
+          <a href="/">← Back to resume</a>
+        </p>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <nav aria-label="Contact and profiles">
+        <a href="mailto:contact@yojosebenitez.lat">contact@yojosebenitez.lat</a>
+        <span aria-hidden="true">·</span>
+        <a href="https://github.com/josezy" target="_blank" rel="me noopener noreferrer">GitHub</a>
+        <span aria-hidden="true">·</span>
+        <a href="https://www.linkedin.com/in/yojosebenitez/" target="_blank" rel="me noopener noreferrer"
+          >LinkedIn</a
+        >
+      </nav>
+    </footer>
+    <script>
+      (function (C, A, L) {
+        let p = function (a, ar) {
+          a.q.push(ar);
+        };
+        let d = C.document;
+        C.Cal =
+          C.Cal ||
+          function () {
+            let cal = C.Cal;
+            let ar = arguments;
+            if (!cal.loaded) {
+              cal.ns = {};
+              cal.q = cal.q || [];
+              d.head.appendChild(d.createElement("script")).src = A;
+              cal.loaded = true;
+            }
+            if (ar[0] === L) {
+              const api = function () {
+                p(api, arguments);
+              };
+              const namespace = ar[1];
+              api.q = api.q || [];
+              if (typeof namespace === "string") {
+                cal.ns[namespace] = cal.ns[namespace] || api;
+                p(cal.ns[namespace], ar);
+                p(cal, ["initNamespace", namespace]);
+              } else p(cal, ar);
+              return;
+            }
+            p(cal, ar);
+          };
+      })(window, "https://app.cal.com/embed/embed.js", "init");
+
+      Cal("init", "30min", { origin: "https://app.cal.com" });
+      Cal.ns["30min"]("inline", {
+        elementOrSelector: "#cal-embed",
+        calLink: "yojosebenitez/30min",
+        config: { layout: "month_view", theme: "light" },
+      });
+      Cal.ns["30min"]("ui", {
+        theme: "light",
+        cssVarsPerTheme: { light: { "cal-brand": "#243e36" } },
+        hideEventTypeDetails: false,
+        layout: "month_view",
+      });
+    </script>
+  </body>
+</html>

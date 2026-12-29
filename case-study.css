@@ -169,3 +169,18 @@
     padding-top: 2rem;
   }
 }
+
+.booking__embed {
+  width: 100%;
+  min-height: 640px;
+  overflow: auto;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--surface);
+}
+
+.booking__fallback {
+  margin: 0.75rem 0 0;
+  font-size: 0.9rem;
+  color: var(--muted);
+}
